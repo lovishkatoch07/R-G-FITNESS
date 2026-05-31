@@ -9,7 +9,9 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import HomeDirectory from "./components/HomeDirectory";
 import WhyChoose from "./components/WhyChoose";
+import Programs from "./components/Programs";
 import Membership from "./components/Membership";
+import Trainers from "./components/Trainers";
 import Testimonials from "./components/Testimonials";
 import GallerySection from "./components/GallerySection";
 import Facilities from "./components/Facilities";
@@ -25,15 +27,20 @@ export default function App() {
   // Hash-based custom router state
   const [currentPage, setCurrentPage] = useState(() => {
     const hash = window.location.hash.replace("#", "");
-    const validPages = ["home", "why-choose", "membership", "facilities", "gallery", "location"];
+    const validPages = ["home", "why-choose", "programs", "membership", "trainers", "facilities", "gallery", "location"];
     return validPages.includes(hash) ? hash : "home";
+  });
+
+  const [activeSection, setActiveSection] = useState(() => {
+    const hash = window.location.hash.replace("#", "");
+    return hash || "home";
   });
 
   // Watch hash changes to handle browser back/forward and direct links
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash.replace("#", "");
-      const validPages = ["home", "why-choose", "membership", "facilities", "gallery", "location"];
+      const validPages = ["home", "why-choose", "programs", "membership", "trainers", "facilities", "gallery", "location"];
       if (validPages.includes(hash)) {
         setCurrentPage(hash);
       } else {
@@ -46,6 +53,65 @@ export default function App() {
     window.addEventListener("hashchange", handleHashChange);
     return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);
+
+
+
+  // Intercept local hash link clicks to scroll smoothly inline
+  useEffect(() => {
+    const handleAnchorClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement;
+      const anchor = target.closest("a");
+      if (!anchor) return;
+
+      const href = anchor.getAttribute("href");
+      if (href && href.startsWith("#") && href.length > 1) {
+        const targetId = href.substring(1);
+        const element = document.getElementById(targetId);
+        if (element) {
+          e.preventDefault();
+          element.scrollIntoView({ behavior: "smooth", block: "start" });
+          window.history.pushState(null, "", href);
+          setActiveSection(targetId);
+        }
+      }
+    };
+
+    document.addEventListener("click", handleAnchorClick);
+    return () => document.removeEventListener("click", handleAnchorClick);
+  }, []);
+
+  // Intersection Observer to highlight current active header navigation links as we scroll down
+  useEffect(() => {
+    if (currentPage !== "home") {
+      setActiveSection(currentPage);
+      return;
+    }
+
+    const sections = ["home", "why-choose", "programs", "membership", "trainers", "facilities", "gallery", "location"];
+    const activeObservers = sections.map((secId) => {
+      const el = document.getElementById(secId);
+      if (!el) return null;
+      
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setActiveSection(secId);
+          }
+        },
+        {
+          rootMargin: "-25% 0px -55% 0px" // Trigger when segment handles center viewport
+        }
+      );
+      observer.observe(el);
+      return { observer, el };
+    });
+
+    return () => {
+      activeObservers.forEach((obs) => {
+        if (obs) obs.observer.unobserve(obs.el);
+      });
+    };
+  }, [currentPage]);
 
   const handleOpenJoinModal = (planName?: string) => {
     if (planName) {
@@ -70,6 +136,19 @@ export default function App() {
             <Testimonials />
           </motion.div>
         );
+      case "programs":
+        return (
+          <motion.div
+            key="programs"
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -15 }}
+            transition={{ duration: 0.4 }}
+            className="pt-24 pb-12"
+          >
+            <Programs onSelectPlan={(plan) => handleOpenJoinModal(plan)} />
+          </motion.div>
+        );
       case "membership":
         return (
           <motion.div
@@ -81,6 +160,19 @@ export default function App() {
             className="pt-24 pb-12"
           >
             <Membership onSelectPlan={(plan) => handleOpenJoinModal(plan)} />
+          </motion.div>
+        );
+      case "trainers":
+        return (
+          <motion.div
+            key="trainers"
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -15 }}
+            transition={{ duration: 0.4 }}
+            className="pt-24 pb-12"
+          >
+            <Trainers />
           </motion.div>
         );
       case "facilities":
@@ -134,7 +226,9 @@ export default function App() {
           >
             <Hero onJoinClick={() => handleOpenJoinModal("Cardio Plan")} />
             <HomeDirectory />
+            <Programs onSelectPlan={(plan) => handleOpenJoinModal(plan)} />
             <Membership onSelectPlan={(plan) => handleOpenJoinModal(plan)} />
+            <Trainers />
             <GallerySection />
             <ContactLocation />
             <FinalCTA onJoinClick={() => handleOpenJoinModal("Cardio Plan")} />
@@ -146,7 +240,7 @@ export default function App() {
   return (
     <div className="relative overflow-x-hidden min-h-screen bg-black">
       {/* Dynamic Navigation Header with Active Page Props */}
-      <Header currentPage={currentPage} />
+      <Header activeSection={activeSection} />
 
       {/* Switch-based Page Layout under AnimatePresence */}
       <main className="min-h-[80vh]">
@@ -162,7 +256,7 @@ export default function App() {
       <div className="md:hidden fixed bottom-6 right-6 z-40">
         <button
           onClick={() => handleOpenJoinModal("Cardio Plan")}
-          className="px-6 py-3 bg-emerald-400 hover:bg-emerald-500 text-black font-display font-black text-sm rounded-full shadow-[0_4px_20px_rgba(16,185,129,0.4)] flex items-center gap-1.5 transition-transform active:scale-95"
+          className="px-6 py-3 bg-emerald-400 hover:bg-emerald-500 text-black font-display font-black text-sm rounded-full shadow-[0_4px_20px_rgba(229,57,53,0.4)] flex items-center gap-1.5 transition-transform active:scale-95"
         >
           ⚡ Join Now
         </button>

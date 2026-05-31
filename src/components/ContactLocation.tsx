@@ -23,8 +23,8 @@ export default function ContactLocation() {
       const day = now.getDay(); // 0 is Sunday, 1 is Monday...
 
       let open = false;
-      // Open Daily: Closes at 4 PM (16:00), typically opens at 05:00 AM
-      if (hour >= 5 && hour < 16) {
+      // Open Daily: Closes at 10 PM (22:00), opens at 05:00 AM
+      if (hour >= 5 && hour < 22) {
         open = true;
       }
       setIsOpenNow(open);
@@ -51,11 +51,11 @@ export default function ContactLocation() {
             FIND OUR LOCATION
           </span>
           <h2 className="font-display font-black text-3xl sm:text-4xl md:text-5xl text-white mt-1 tracking-tight">
-            Visit The Strength Culture Jammu
+            Visit R.G Fitness Jammu
           </h2>
           <div className="h-1.5 w-24 bg-emerald-500 mx-auto mt-4 rounded-full" />
           <p className="font-sans text-gray-400 mt-4 leading-relaxed font-light">
-            Conveniently situated in Talab Tillo with massive front parking, easy pedestrian access, and clean neighborhood atmosphere.
+            Conveniently situated Behind Govt. Girls Hr. Sec. School in Jammu with excellent neighborhood safety and premium access.
           </p>
         </div>
 
@@ -137,13 +137,13 @@ export default function ContactLocation() {
             <div className="flex flex-col sm:flex-row gap-4 mt-auto">
               <a
                 href={`tel:${gymPhoneNumber}`}
-                className="w-full px-5 py-4 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-400 hover:to-teal-600 text-black font-display font-bold rounded-xl flex items-center justify-center gap-2 shadow-[0_5px_15px_rgba(16,185,129,0.2)]"
+                className="w-full px-5 py-4 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-400 hover:to-teal-600 text-black font-display font-bold rounded-xl flex items-center justify-center gap-2 shadow-[0_5px_15px_rgba(229,57,53,0.2)]"
               >
                 <Phone className="w-4 h-4 stroke-[2.5]" />
                 Call Direct Now
               </a>
               <a
-                href={`https://wa.me/919596887888?text=Hi The Strength Culture Jammu! I am interested in joining. Please guide.`}
+                href={`https://wa.me/917006797900?text=Hi R.G Fitness Jammu! I am interested in joining. Please guide.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full px-5 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-display font-bold rounded-xl flex items-center justify-center gap-2 transition-colors"
@@ -158,7 +158,7 @@ export default function ContactLocation() {
           {/* Map Column (7 cols) */}
           <div className="lg:col-span-7 rounded-3xl overflow-hidden border border-white/10 bg-zinc-900 min-h-[350px] shadow-2xl relative flex flex-col justify-between">
             <iframe
-              title="The Strength Culture Location Map"
+              title="R.G Fitness Location Map"
               src={GYM_LOCATION.mapEmbedUrl}
               className="w-full h-full min-h-[380px] border-0"
               allowFullScreen={true}

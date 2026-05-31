@@ -23,35 +23,26 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-display font-black text-lg tracking-tight text-white group-hover:text-emerald-400 transition-colors block">
-                  THE STRENGTH CULTURE
+                  R.G Fitness
                 </span>
                 <span className="text-[9px] text-gray-500 tracking-widest uppercase block -mt-1 font-semibold">
-                  Affordable Premium • Jammu
+                  Best Unisex Gym • Jammu
                 </span>
               </div>
             </a>
             <p className="text-gray-400 leading-relaxed font-light text-sm">
-              We provide Jammu’s most hygienic, well-equipped, and affordable premium gym experience. Located conveniently in Talab Tillo, Talab Tillo's favorite workout hub for lifters and beginners alike.
+              We provide Jammu’s most hygienic, well-equipped, and premium unisex gym experience. Train with expert coaches and join a motivating fitness community built for real results.
             </p>
             {/* Social handles */}
             <div className="flex items-center gap-3 pt-2">
               <a
-                href={`https://instagram.com/${INSTAGRAM_HANDLE}`}
+                href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 hover:border-emerald-400 hover:bg-emerald-400 hover:text-black flex items-center justify-center text-gray-400 transition-all duration-300"
                 aria-label="Instagram profile"
               >
                 <Instagram className="w-4 h-4" />
-              </a>
-              <a
-                href={`https://facebook.com/${FACEBOOK_HANDLE}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 hover:border-emerald-400 hover:bg-emerald-400 hover:text-black flex items-center justify-center text-gray-400 transition-all duration-300"
-                aria-label="Facebook page"
-              >
-                <Facebook className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -64,7 +55,7 @@ export default function Footer() {
             <ul className="space-y-3 font-light text-gray-400">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <span>Plot No. 5, Opposite Kamla Palace, Talab Tillo, Link Road, Jammu, Jammu and Kashmir 180002</span>
+                <span>{GYM_LOCATION.address}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -72,7 +63,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Email response: <a href="mailto:info@thestrengthculture.com" className="text-white hover:text-emerald-400">info@thestrengthculture.com</a></span>
+                <span>Email response: <a href="mailto:info@rgfitnessjammu.com" className="text-white hover:text-emerald-400">info@rgfitnessjammu.com</a></span>
               </li>
             </ul>
           </div>
@@ -110,7 +101,7 @@ export default function Footer() {
       {/* Bottom Legal Segment */}
       <div className="bg-black py-6 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-gray-500">
-          <p>© {currentYear} THE STRENGTH CULTURE Jammu. All absolute rights reserved.</p>
+          <p>© {currentYear} R.G Fitness Jammu. All absolute rights reserved.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-gray-400">Terms of Service</a>
             <span>•</span>

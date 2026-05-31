@@ -6,20 +6,20 @@
 import { Testimonial, Facility, MembershipPlan, WhyChooseItem, GalleryItem } from "./types";
 
 export const GOOGLE_RATING = {
-  stars: 4.8,
-  reviewsCount: "116+ Reviews",
+  stars: 4.4,
+  reviewsCount: "82+ Reviews",
   source: "Google Reviews"
 };
 
-export const INSTAGRAM_HANDLE = "thestrengthculture";
-export const FACEBOOK_HANDLE = "thestrengthculture";
-export const gymPhoneNumber = "+919596887888"; // Real-style contact for The Strength Culture
+export const INSTAGRAM_HANDLE = "rgfitness_jammu";
+export const FACEBOOK_HANDLE = "rgfitness_jammu";
+export const gymPhoneNumber = "+91 70067 97900"; // Active helpline for R.G Fitness
 export const GYM_LOCATION = {
-  address: "Plot No. 5, Opposite Kamla Palace, Talab Tillo, Link Road, Jammu, Jammu & Kashmir 180002",
-  mapEmbedUrl: "https://www.google.com/maps?q=THE%20STRENGTH%20CULTURE,%20Talab%20Tillo,%20Jammu&z=17&output=embed", // Working live map embed URL for The Strength Culture Jammu
-  gmapsLink: "https://www.google.com/maps/search/?api=1&query=THE+STRENGTH+CULTURE+Talab+Tillo+Jammu",
+  address: "187, Behind Govt. Girls Hr. Sec. School, Jammu, Jammu & Kashmir 180005",
+  mapEmbedUrl: "https://www.google.com/maps?q=187,+Behind+Govt.+Girls+Hr.+Sec.+School,+Jammu&z=17&output=embed", // Working live map embed URL
+  gmapsLink: "https://www.google.com/maps/search/?api=1&query=187,+Behind+Govt.+Girls+Hr.+Sec.+School,+Jammu",
   openingHours: [
-    { day: "Open Daily", hours: "Closes at 4 PM" }
+    { day: "Open Daily", hours: "05:00 AM - 10:00 PM" }
   ]
 };
 
@@ -64,118 +64,109 @@ export const membershipPlans: MembershipPlan[] = [
 
 export const facilities: Facility[] = [
   {
-    id: "world-class-equipment",
-    title: "World-Class Equipment",
-    description: "Train using premium-quality machines and equipment designed for maximum performance.",
-    iconName: "Flame"
-  },
-  {
-    id: "powerlifting-setup",
-    title: "Powerlifting Setup",
-    description: "Dedicated combo racks, competition-style plates, and strength-focused training areas.",
+    id: "modern-equipment",
+    title: "Modern Gym Equipment",
+    description: "Train with high-quality machines and equipment designed for effective workouts.",
     iconName: "Dumbbell"
   },
   {
-    id: "professional-trainers",
-    title: "Professional Trainers",
-    description: "Experienced trainers providing guidance, motivation, and proper workout techniques.",
-    iconName: "Wind"
+    id: "expert-trainers",
+    title: "Expert Trainers",
+    description: "Experienced trainers dedicated to helping members reach their fitness goals.",
+    iconName: "Users"
   },
   {
-    id: "motivating-environment",
-    title: "Motivating Environment",
-    description: "A positive and energetic atmosphere that helps members stay consistent and focused.",
-    iconName: "Droplet"
+    id: "supportive-environment",
+    title: "Supportive Environment",
+    description: "Friendly staff and motivating coaches that make every member feel welcome.",
+    iconName: "HeartHandshake"
   },
   {
-    id: "strength-focus",
-    title: "Strength Training Focus",
-    description: "Specialized setup for strength athletes, bodybuilders, and powerlifters.",
+    id: "personal-guidance",
+    title: "Personal Guidance",
+    description: "Get customized support and workout recommendations whenever you need.",
+    iconName: "Sparkles"
+  },
+  {
+    id: "unisex-facility",
+    title: "Unisex Facility",
+    description: "Comfortable and inclusive environment for both men and women to train confidently.",
     iconName: "ShieldCheck"
   },
   {
-    id: "clean-modern",
-    title: "Clean & Modern Facility",
-    description: "Well-maintained gym environment with modern infrastructure and equipment.",
-    iconName: "Sparkles"
+    id: "clean-maintained",
+    title: "Clean & Well-Maintained",
+    description: "Professional hygiene standards, active sanitation, and regular equipment maintenance.",
+    iconName: "Wind"
   }
 ];
 
 export const whyChooseItems: WhyChooseItem[] = [
   {
-    id: "affordable-pricing",
-    title: "Incredible Price-To-Value Ratio",
-    description: "Unlock absolute elite-quality training facilities starting at just ₹800/month. No heavy initiation charges, complete cost transparency.",
-    iconName: "BadgeIndianRupee",
-    accentText: "Best Rate in Jammu"
-  },
-  {
-    id: "hygienic-environment",
-    title: "Unrivaled Hygienic Shield",
-    description: "We lead Jammu with our pristine cleanliness index. Equipment is actively wiped after sessions, maintaining 100% odor-free conditions.",
+    id: "rating-badge",
+    title: "4.4 Star Google Rating",
+    description: "Proudly recognized as Jammu's trusted training hub for delivering exceptional customer experiences.",
     iconName: "CheckCircle2",
-    accentText: "Always Spotless"
+    accentText: "Top Rated unisex gym"
   },
   {
-    id: "modern-equipment",
-    title: "Modern Biomechanical Brands",
-    description: "Our range contains scientifically-aligned weight stacks and plate structures designed to protect joints and maximize muscle activation.",
-    iconName: "Cpu",
-    accentText: "State-of-the-Art"
+    id: "positive-reviews",
+    title: "82+ Positive Reviews",
+    description: "Our members love our motivating trainers, pristine equipment, and professional workout culture.",
+    iconName: "Sparkles",
+    accentText: "Highly Recommended"
   },
   {
-    id: "motivating-atmosphere",
-    title: "Calm, Focused & Welcoming",
-    description: "Experience positive fitness energy with carefully designed acoustics, motivational lighting, and zero intimidation.",
+    id: "expert-coaches",
+    title: "Professional Trainers",
+    description: "Learn proper biomechanics, workout structures, and transformation plans from certified coaches.",
+    iconName: "Users",
+    accentText: "Certified Experts"
+  },
+  {
+    id: "unisex-comfort",
+    title: "Inclusive Unisex Environment",
+    description: "We host an extremely welcoming space where both men and women train comfortably with equal support.",
     iconName: "HeartHandshake",
-    accentText: "Positive Vibes Only"
+    accentText: "Safe & Friendly"
   }
 ];
 
 export const testimonials: Testimonial[] = [
   {
     id: "review-1",
-    author: "Arush Sharma",
+    author: "Prince Sharma",
     role: "Regular Member",
     rating: 5,
-    text: "The best gym in Jammu with high-quality and advanced machinery. Great environment inside the gym.",
-    date: "4 months ago",
-    isGoogleReview: true
-  },
-  {
-    id: "review-2",
-    author: "Madhvan Sharma",
-    role: "Fitness Enthusiast",
-    rating: 5,
-    text: "This gym is fantastic. Friendly staff, modern equipment, excellent cleanliness, and a great variety of training options.",
-    date: "a year ago",
-    isGoogleReview: true
-  },
-  {
-    id: "review-3",
-    author: "Rizwan Mughal",
-    role: "Local Guide",
-    rating: 5,
-    text: "One of the finest places to train in North India. Best-in-class equipment, amazing ambience, and a heaven for strength training and powerlifters.",
-    date: "2 years ago",
-    isGoogleReview: true
-  },
-  {
-    id: "review-4",
-    author: "Member Review",
-    role: "Regular Lifter",
-    rating: 5,
-    text: "Environment is so motivating. Trainers are polite and supportive. Feels like a second home.",
+    text: "Big respect to my trainer Arif and Rocky — the people behind the discipline, progress, and motivation.",
     date: "2 months ago",
     isGoogleReview: true
   },
   {
-    id: "review-5",
-    author: "Member Review",
-    role: "Strength Athlete",
+    id: "review-2",
+    author: "Aashviee Kochhar",
+    role: "Fitness Enthusiast",
     rating: 5,
-    text: "This place has one of the biggest and finest machine setups for back and leg training.",
-    date: "3 months ago",
+    text: "Overall experience is mind-blowing. The coaches are well trained and put in a lot of effort for every member.",
+    date: "1 month ago",
+    isGoogleReview: true
+  },
+  {
+    id: "review-3",
+    author: "Gym Member",
+    role: "Verified Member",
+    rating: 5,
+    text: "The staff and trainers treat everyone equally and create a supportive environment.",
+    date: "3 weeks ago",
+    isGoogleReview: true
+  },
+  {
+    id: "review-4",
+    author: "Gym Member",
+    role: "Active Lifter",
+    rating: 5,
+    text: "One of the most motivating gyms in Jammu with excellent coaching support.",
+    date: "4 months ago",
     isGoogleReview: true
   }
 ];
@@ -185,49 +176,49 @@ export const galleryItems: GalleryItem[] = [
     id: "gal-1",
     imageUrl: "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop",
     category: "Cardio Zone",
-    title: "Ultra-Modern Treadmills",
-    caption: "Pristine, commercial Cardio setups overlooking Jammu's scenic Link Road."
+    title: "Ultra-Modern Cardio Suite",
+    caption: "High-end commercial treadmills and ellipticals overlooks Jammu's scenic streets."
   },
   {
     id: "gal-2",
     imageUrl: "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=800&auto=format&fit=crop",
     category: "Strength Training",
-    title: "Heavy Resistance Rack",
-    caption: "Premium metal bells, high weight capacities, and disinfected anti-slip bars."
+    title: "Heavy Resistance Racks",
+    caption: "Plate-loaded stacks, heavy free-weights, and disinfected anti-slip bars."
   },
   {
     id: "gal-3",
     imageUrl: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800&auto=format&fit=crop",
     category: "Workout Setup",
-    title: "Disinfected Weight Plates",
-    caption: "Clean, organized plate stacks with convenient grip patterns for easy loading."
+    title: "Perfect Transformation Zones",
+    caption: "Symmetric equipment configurations with convenient weight layout patterns."
   },
   {
     id: "gal-4",
     imageUrl: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=800&auto=format&fit=crop",
     category: "Interior Design",
-    title: "Symmetric Aesthetic Layout",
-    caption: "Spacious training floors designed for safe biomechanical movement paths."
+    title: "Symmetric Aesthetic Layouts",
+    caption: "Spacious training floors designed for safe biomechanical motion paths."
   },
   {
     id: "gal-5",
     imageUrl: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop",
-    category: "Pure RO Water",
+    category: "Cardio Zone",
     title: "Hydration Facilities",
-    caption: "State of the art hot and cold RO water dispensers situated at key access nodes."
+    caption: "Clean, hygienic hot and cold RO water dispensers easily accessible."
   },
   {
     id: "gal-6",
     imageUrl: "https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=800&auto=format&fit=crop",
-    category: "Acoustics & Air",
-    title: "Pure Airflow",
-    caption: "Fully-functional high-capacity central air conditioners managing crisp cooling temperature."
+    category: "Interior Design",
+    title: "Pure Ventilation & AC",
+    caption: "Fully operational central climate controllers managing refreshing air."
   }
 ];
 
 export const mockCounters = [
-  { value: "4.8 ★", label: "Google Rating", sub: "116+ reviews verified" },
-  { value: "₹800", label: "Starting Plan", sub: "Most affordable in Talab Tillo" },
-  { value: "100%", label: "Hygienic Shield", sub: "Spotless multi-cycle clean daily" },
+  { value: "4.4 ★", label: "Google Rating", sub: "82+ reviews verified" },
+  { value: "₹800", label: "Starting Plan", sub: "Unbeatable local rate" },
+  { value: "100%", label: "Unisex Comfort", sub: "Safe & inclusive space" },
   { value: "05 AM", label: "Early Access", sub: "Work out in your preferred slot" }
 ];

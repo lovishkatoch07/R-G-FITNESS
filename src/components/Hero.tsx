@@ -46,7 +46,7 @@ export default function Hero({ onJoinClick }: HeroProps) {
             ))}
           </div>
           <span className="text-sm font-medium text-gray-200">
-            <span className="font-bold text-emerald-400">{GOOGLE_RATING.stars}</span> Rating with {GOOGLE_RATING.reviewsCount} Reviews
+            4.4★ Rating | 82+ Reviews | Trusted by Fitness Enthusiasts in Jammu
           </span>
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse ms-2" />
         </motion.div>
@@ -58,9 +58,9 @@ export default function Hero({ onJoinClick }: HeroProps) {
           transition={{ duration: 0.8, delay: 0.1 }}
           className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white tracking-tight leading-[1.1] max-w-5xl mx-auto"
         >
-          Train Like a Champion at{" "}
+          Transform Your Body at{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-500 text-glow-emerald">
-            THE STRENGTH CULTURE
+            Jammu's Leading Unisex Gym
           </span>
         </motion.h1>
 
@@ -71,7 +71,7 @@ export default function Hero({ onJoinClick }: HeroProps) {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="mt-6 text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto font-sans font-light leading-relaxed"
         >
-          Jammu's premier destination for strength training, powerlifting, muscle building, and overall fitness. Experience world-class equipment, expert guidance, and a motivating atmosphere designed for results.
+          Train with expert coaches, modern equipment, motivating trainers, and a supportive fitness community that helps you achieve real results.
         </motion.p>
 
         {/* Call to Actions */}
@@ -83,9 +83,9 @@ export default function Hero({ onJoinClick }: HeroProps) {
         >
           <button
             onClick={onJoinClick}
-            className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-black font-display font-bold rounded-xl shadow-[0_10px_30px_-5px_rgba(16,185,129,0.35)] hover:shadow-[0_10px_35px_rgba(6,182,212,0.45)] flex items-center justify-center gap-2 transition-all duration-300 transform hover:-translate-y-0.5 pointer-events-auto"
+            className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-black font-display font-bold rounded-xl shadow-[0_10px_30px_-5px_rgba(229,57,53,0.35)] hover:shadow-[0_10px_35px_rgba(255,107,53,0.45)] flex items-center justify-center gap-2 transition-all duration-300 transform hover:-translate-y-0.5 pointer-events-auto"
           >
-            Start Training
+            Start Your Fitness Journey
             <ArrowRight className="w-5 h-5 stroke-[2.5]" />
           </button>
           
@@ -93,7 +93,7 @@ export default function Hero({ onJoinClick }: HeroProps) {
             href="#location"
             className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-emerald-400/30 text-white font-display font-semibold rounded-xl text-center transition-all duration-300"
           >
-            Visit Gym
+            Visit Our Gym
           </a>
         </motion.div>
 

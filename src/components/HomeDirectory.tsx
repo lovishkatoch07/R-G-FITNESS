@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "motion/react";
-import { HelpCircle, CreditCard, Flame, Image, MapPin, ArrowRight } from "lucide-react";
+import { HelpCircle, CreditCard, Flame, Image, MapPin, ArrowRight, Dumbbell } from "lucide-react";
 
 interface DirectoryCardProps {
   title: string;
@@ -15,19 +15,29 @@ interface DirectoryCardProps {
 
 const directoryItems = [
   {
-    title: "Why The Strength Culture?",
-    description: "Discover our unique focus on elite biomechanical equipment, high hygiene loops, and dedicated trainers.",
-    features: ["spotless sanitation", "no congestion", "expert support"],
+    title: "Why R.G Fitness?",
+    description: "Discover our premium unisex environment, certified floor trainers, and highly supportive fitness culture.",
+    features: ["4.4 Google Rating", "Unisex Training", "Expert Support"],
     icon: HelpCircle,
-    badge: "Unique Culture",
+    badge: "Our Philosophy",
     hash: "why-choose",
     gradient: "from-emerald-400 via-teal-400 to-emerald-500",
-    glowClass: "hover:shadow-[0_10px_30px_rgba(52,211,153,0.15)]",
+    glowClass: "hover:shadow-[0_10px_30px_rgba(229,57,53,0.15)]",
+  },
+  {
+    title: "Fitness Programs",
+    description: "Explore our results-driven programs tailored to every fitness goal, from weight loss to muscle building.",
+    features: ["Weight Loss Tracks", "Hypertrophy Stacks", "Beginner Transformation"],
+    icon: Flame,
+    badge: "Core Disciplines",
+    hash: "programs",
+    gradient: "from-orange-500 via-red-500 to-rose-500",
+    glowClass: "hover:shadow-[0_10px_30px_rgba(255,107,53,0.15)]",
   },
   {
     title: "Membership Plans",
     description: "Premium fitness made fully accessible to everyone starting at just ₹800/month with complete cost transparency.",
-    features: ["strength training at ₹800/mo", "cardio elite at ₹1500/mo", "no maintenance fees"],
+    features: ["strength plan at ₹800/mo", "cardio elite at ₹1500/mo", "no maintenance fees"],
     icon: CreditCard,
     badge: "Best Rates",
     hash: "membership",
@@ -36,9 +46,9 @@ const directoryItems = [
   },
   {
     title: "Elite Facilities",
-    description: "Explore our state-of-the-art commercial machines, heavy lifting section, RO hydration, and active HVAC fresh air control.",
-    features: ["olympic-grade bars", "unlimited cardio zone", "central AC"],
-    icon: Flame,
+    description: "Explore our modern gym machinery, dedicated heavy lifting setup, RO drinking water, and central climate HVAC control.",
+    features: ["Modern Equipment", "Unisex Friendly Zone", "Hygiene sanitation"],
+    icon: Dumbbell,
     badge: "Modern Stacks",
     hash: "facilities",
     gradient: "from-cyan-400 via-teal-400 to-cyan-500",
@@ -47,7 +57,7 @@ const directoryItems = [
   {
     title: "Virtual Tour Gallery",
     description: "Browse pristine spaces, symmetric layout flows, organized plate cages, and dynamic training floor aesthetics.",
-    features: ["visual overview", "modern equipment layout", "organized equipment"],
+    features: ["Visual Overview", "Modern Layout", "Pristine Spaces"],
     icon: Image,
     badge: "Interactive Show",
     hash: "gallery",
@@ -56,8 +66,8 @@ const directoryItems = [
   },
   {
     title: "Location & Timings",
-    description: "Find us easily opposite Kamla Palace, Talab Tillo. Check our early 5:00 AM slots and front parking logistics.",
-    features: ["talab tillo center", "flexible schedules", "massive parking"],
+    description: "Find us easily Behind Govt. Girls Hr. Sec. School, Jammu. Check our early 5:00 AM slots and easy access.",
+    features: ["School Link Road", "Flexible schedules", "05:00 AM - 10:00 PM"],
     icon: MapPin,
     badge: "Visit Today",
     hash: "location",

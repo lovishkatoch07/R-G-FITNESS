@@ -51,7 +51,7 @@ export default function MembershipModal({
 
   // Compile pre-filled Whatsapp text message
   const whatsappText = encodeURIComponent(
-    `Hello The Strength Culture Jammu!\n\nI want to enroll under your *${formData.chosenPlan}* Plan.\n\n*Name:* ${formData.fullName}\n*Phone:* ${formData.phoneNumber}\n*Preferred Workout Timings:* ${formData.preferredSlot}\n\nCan you please confirm my slot allocation? Thank you!`
+    `Hello R.G Fitness Jammu!\n\nI want to enroll under your *${formData.chosenPlan}* Plan.\n\n*Name:* ${formData.fullName}\n*Phone:* ${formData.phoneNumber}\n*Preferred Workout Timings:* ${formData.preferredSlot}\n\nCan you please confirm my slot allocation? Thank you!`
   );
 
   return (
@@ -78,7 +78,7 @@ export default function MembershipModal({
                 SECURE YOUR SPOT
               </span>
               <h3 className="font-display font-black text-2xl text-white">
-                THE STRENGTH CULTURE Enrollment
+                R.G Fitness Enrollment
               </h3>
               <p className="font-sans text-xs text-gray-400 font-light mt-1">
                 Enter your details to register. After simple submission, you can immediately notify our training coordinator via WhatsApp message.
@@ -114,7 +114,7 @@ export default function MembershipModal({
                   name="phoneNumber"
                   value={formData.phoneNumber}
                   onChange={handleInputChange}
-                  placeholder="e.g. +91 95968 87888"
+                  placeholder="e.g. +91 70067 97900"
                   required
                   className="w-full px-4 py-3 bg-zinc-900 border border-white/10 rounded-xl text-sm text-white focus:outline-none focus:border-emerald-500 placeholder:text-gray-600 transition-colors"
                 />
@@ -159,7 +159,7 @@ export default function MembershipModal({
               {/* Action Button */}
               <button
                 type="submit"
-                className="w-full mt-6 py-4 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-black font-display font-black rounded-xl text-sm shadow-[0_5px_15px_rgba(16,185,129,0.2)] flex items-center justify-center gap-2 transition-all cursor-pointer"
+                className="w-full mt-6 py-4 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-black font-display font-black rounded-xl text-sm shadow-[0_5px_15px_rgba(229,57,53,0.2)] flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <Send className="w-4 h-4 stroke-[2.5]" />
                 Proceed with Registration
@@ -191,7 +191,7 @@ export default function MembershipModal({
             {/* Whatsapp Direct link */}
             <div className="mt-8 space-y-3">
               <a
-                href={`https://wa.me/919596887888?text=${whatsappText}`}
+                href={`https://wa.me/917006797900?text=${whatsappText}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-4 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-display font-black rounded-xl text-sm shadow-lg flex items-center justify-center gap-2 hover:bg-emerald-600 transition-colors"
@@ -205,7 +205,7 @@ export default function MembershipModal({
                 className="w-full py-3 bg-zinc-900 hover:bg-zinc-800 text-gray-300 font-display font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-colors"
               >
                 <PhoneCall className="w-3.5 h-3.5 text-emerald-400" />
-                Or Call +91 95968 87888
+                Or Call {gymPhoneNumber}
               </a>
             </div>
 
